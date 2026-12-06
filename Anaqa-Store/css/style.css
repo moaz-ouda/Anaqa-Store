@@ -1,0 +1,258 @@
+body{
+    
+    margin : 0 ;
+    background-color: #9E3B4F;
+    height: 1000px;
+    font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+}
+*{
+    box-sizing: border-box;
+}
+img{
+    max-width: 100%;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+
+.h1{
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #ffa513;
+    margin-top: 200px ;
+}
+
+.img-head{
+
+    width: 200px ;
+    height : 50px ;
+    background-image: url(../img/اللوجو\ الرئيسي@1x.png);
+    background-size: cover;
+    background-position: center;
+}
+.header1{
+    
+    position: sticky ;
+    top:20px;
+
+}
+.container2{
+    background-color:#FAF7F2;
+    width: 90%;
+    margin:auto;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    
+}
+.container2 ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 40px;
+}
+.container2 ul a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    color: #9E3B4F;
+}
+.container2 ul a:hover{
+    border-bottom: 2px #FAF7F2 solid;
+    border-radius: 5px;
+    padding: 10px;
+    transition: .3s;
+}
+.container2 ul a:hover{
+    border-bottom: 2px #86303F solid;
+    border-radius: 5px;
+}
+
+.btn-sign{
+    color: #FAF7F2;
+    background-color: #9E3B4F;
+    width: 90px;
+    height: 40px ;
+    border-radius: 10px;
+    font-size: 18px;
+margin-left: 150px;
+    background-color: #ffa513;
+}
+
+.btn-sign:hover{
+    color: #9E3B4F ;
+    background-color:#FAF7F2 ;
+}
+.goin  {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1 ;
+    text-align: center;
+    
+}
+
+
+
+/*/////////////////////////////////////الفورم */
+    
+    .sign-in-activity{
+    width: 100%;
+    height: 100vh;
+
+    display: none;
+
+    background-color: #0000006f;
+    align-items: center;
+    justify-content: center;
+    
+
+    }
+    .sign-active{
+        text-align: right;
+        color: #fff;
+        background-color: #00000095;
+        display: grid ;
+        position: fixed ;
+        z-index: 9999999;
+        width: 100%;
+        height: 100vh;
+    }
+
+    .login-form {
+    width: 380px;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background-color: #000000cf;
+    border-radius: 30px;   
+    box-shadow: 2px 2px 15px rgba(0, 0, 0, .7);
+    padding: 30px;
+    }
+
+    .login-form h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 800;
+    }
+
+    .subtitle {
+    margin: 0;
+    font-size: 16px;
+    color: #d8d3ce;
+    }
+
+    .login-form label {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: -10px;
+    }
+
+    .login-form input {
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #CFC6BB;
+    border-radius: 8px;
+    background: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    }
+
+    .login-form input:focus {
+    outline: 2px solid #9E3B4F;
+    border-color: transparent;
+    }
+
+    .login-form button {
+    height: 50px;
+    border: 0;
+    border-radius: 8px;
+    background: #9E3B4F;
+    color: #fff;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    }
+
+.login-form button:hover {
+    background: #86303F;
+}
+
+
+/**********************************************************************************************/
+
+.hero{
+    width: 80%;
+    margin: -40px  auto;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    
+}
+.img {
+
+    background: url(../img/اللوجو\ -\ خلفية\ وردية@2x.png);
+    width: 50% ;
+    height: 300px;
+    margin: auto;
+    align-items: center ;
+    background-position: center;
+    background-size: cover;
+}
+.hero p {
+    margin-top: -20px;
+    text-align: center ;
+    color: #FAF7F2;
+    font-size: 22px;
+    padding-bottom: 20px;
+}
+.hero .colors {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: repeat(3 , 1fr);
+    gap: 10px;
+    
+}
+.hero .colors a{
+    text-align: center;
+    color: #9E3B4F;
+    text-decoration: none;
+    
+}
+.hero .colors .pink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e9c9d0;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+.hero .colors a .pink:hover{margin: 0 0 20px 20px; transition: .3s;}
+.hero .colors .blue{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #C6D5DE;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+.hero .colors a .blue:hover{ margin: 0 5px 20px 5px;  transition: .3s;}
+
+.hero .colors .yellow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FBD9A0;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+}
+.hero .colors a .yellow:hover{ margin:0 20px 20px 0 ; transition: .3s; }
