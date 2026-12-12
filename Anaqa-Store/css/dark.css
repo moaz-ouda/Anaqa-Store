@@ -1,0 +1,104 @@
+.theme-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgba(0, 0, 0, 0.605);
+    border-radius: 50%;
+    background: transparent;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+.theme-btn:hover {
+    background: black;
+    color: white;
+}
+
+body,
+.container2,
+.product,
+.dress,
+.dress2,
+.idea,
+.footer,
+.grid .rigth {
+    transition: background-color .3s, color .3s, border-color .3s;
+}
+
+/* ===================== الوضع الليلي ===================== */
+
+html.dark body {
+    background-color: #14121a;
+    color: #eee;
+}
+
+html.dark .container2 {
+    background-color: #1e1b26;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, .8);
+}
+
+html.dark .container2 a h1,
+html.dark .grid h3,
+html.dark .dresses h3,
+html.dark .idea h3,
+html.dark #txt {
+    color: #f2f2f2;
+}
+
+html.dark .container2 ul a {
+    color: #f0f0f0;
+}
+
+html.dark .btn-2,
+html.dark .btn-3,
+html.dark .theme-btn {
+    color: #f2f2f2;
+    border-color: rgba(255, 255, 255, 0.5);
+}
+html.dark .theme-btn:hover {
+    background: #f2f2f2;
+    color: #14121a;
+}
+
+html.dark .product,
+html.dark .dress,
+html.dark .dress2,
+html.dark .idea {
+    background-color: #1e1b26;
+    border-color: #555;
+}
+
+html.dark .img,
+html.dark .img1,
+html.dark .idea-img {
+    color: #000;
+}
+
+html.dark .grid p,
+html.dark .dresses p,
+html.dark .idea p,
+html.dark .head h1 {
+    filter: brightness(1.9);
+}
+
+html.dark .head p {
+    color: #ccc;
+}
+
+html.dark .grid .rigth {
+    background-color: rgba(40, 36, 50, 0.92);
+}
+html.dark .grid .rigth p:not(:hover) {
+    color: #eee;
+}
+
+html.dark fieldset {
+    border-color: #555;
+}
+
+html.dark .footer {
+    background: #1b1822;
+}

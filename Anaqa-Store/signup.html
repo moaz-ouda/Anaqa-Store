@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>إنشاء حساب | أناقة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/sign.css">
+  <link rel="stylesheet" href="css/dark.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+
+
+  <section class="header1" >
+        <div class="container2">
+            
+            <a href="index.html" id="header1" ><div class="img-head"></div></a>
+            <div class="links">
+                <ul>
+                    <li><a href="women.html"> أزياء للنساء </a></li>
+                    <li><a href="men.html"> أزياء للرجال </a></li>
+                    <li><a href="kids.html"> أزياء للأطفال </a></li>
+                </ul>
+            </div>
+            <button id="sign-in" class="btn-sign">Sign In</button>
+        </div>
+    </section>
+
+
+    <div class="sign-in-activity">
+
+        <form class="login-form">
+    <h1> أهلا بك👋 </h1>
+    <p class="subtitle">سجّل الدخول لتتسوق أحدث الأزياء</p>
+
+    <label for="email">البريد الإلكتروني</label>
+    <input type="email" id="email" placeholder="name@example.com" required>
+
+    <label for="password">كلمة المرور</label>
+    <input type="password" id="password" placeholder="••••••••" required>
+        <a href="signup.html" class="dont_have">_ما_ عندك _حساب _؟ <strong><u> اضغط هنا </u></strong>لإنشاء_حساب _جديد_</a>
+    <button type="submit" class="submit" >تسجيل الدخول</button>
+    </form>
+    
+    </div>
+
+  <main class="signup-wrap">
+    <section class="signup-card">
+      <h1>انضم لأناقة</h1>
+      <p class="subtitle">أنشئ حسابك بدقيقة وابدأ التسوق</p>
+
+      <form action="#" method="post">
+
+        <div class="field">
+          <label for="name">الاسم الكامل</label>
+          <input type="text" id="name" name="name" placeholder="مثال: أحمد محمد" required>
+        </div>
+
+        <div class="field">
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">رقم الجوال</label>
+          <input type="tel" id="phone" name="phone" placeholder="05XXXXXXXX" pattern="[0-9]{9,15}" required>
+        </div>
+
+        <div class="field">
+          <label for="password">كلمة المرور</label>
+          <input type="password" id="password" name="password" placeholder="6 أحرف على الأقل" minlength="6" required>
+        </div>
+
+        <div class="field">
+          <label for="confirm">تأكيد كلمة المرور</label>
+          <input type="password" id="confirm" name="confirm" placeholder="أعد كتابة كلمة المرور" minlength="6" required>
+        </div>
+
+        <label class="terms">
+          <input type="checkbox" required>
+          <span>أوافق على الشروط وسياسة الخصوصية</span>
+        </label>
+
+        <button type="submit" class="btn-submit"><a href="index.html">إنشاء الحساب</a></button>
+      </form>
+
+      <p class="have-account">عندك حساب؟ <a href="index.html">سجّل الدخول</a></p>
+    </section>
+  </main>
+
+  <script src="js/sign.js" defer></script>
+</body>
+</html>

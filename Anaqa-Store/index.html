@@ -8,10 +8,13 @@
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="img/اللوجو الرئيسي@1x.png">
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/dark.css">
+    
     <style></style>
     
 </head>
 <body>
+
 
     
         <div class="sign-in-activity">
@@ -21,11 +24,11 @@
     <p class="subtitle">سجّل الدخول لتتسوق أحدث الأزياء</p>
 
     <label for="email">البريد الإلكتروني</label>
-    <input type="email" id="email" placeholder="name@example.com">
+    <input type="email" id="email" placeholder="name@example.com" required>
 
     <label for="password">كلمة المرور</label>
-    <input type="password" id="password" placeholder="••••••••">
-
+    <input type="password" id="password" placeholder="••••••••" required>
+        <a href="signup.html" class="dont_have" >_ما_ عندك _حساب _؟ <strong><u> اضغط هنا </u></strong>لإنشاء_حساب _جديد_</a>
     <button type="submit" class="submit" >تسجيل الدخول</button>
     </form>
     
@@ -33,15 +36,17 @@
     
 
         
-    <section class="header1">
+    <section class="header1" >
         <div class="container2">
-            <!-- <img  src="img/اللوجو الرئيسي@1x.png" alt=""> -->
-            <a href="index.html"><div class="img-head"></div></a>
+            
+            <a href="index.html" id="header1" ><div class="img-head"></div></a>
             <div class="links">
                 <ul>
+                    <li><a href="faq.html"> الأسئلة الشائعة </a></li>
                     <li><a href="women.html"> أزياء للنساء </a></li>
                     <li><a href="men.html"> أزياء للرجال </a></li>
                     <li><a href="kids.html"> أزياء للأطفال </a></li>
+                    
                 </ul>
             </div>
             <button id="sign-in" class="btn-sign">Sign In</button>
@@ -61,6 +66,31 @@
         <h1 class="h1">ما عندك حساب؟ انضم لأناقة بدقيقة وحدة</h1>
         <p>بالأعلى <span> <b><i><strong >sign in</strong></i></b> </span> بالضغط على </p>
     </div>
-    <script src="js/main.js" defer></script>
+
+    <a href="" #header1 class="chevron"  ><i class="fas fa-chevron-up"></i></a>
+
+    <footer class="footer">
+    <div class="footer-inner">
+        
+        <div class="social-links">
+        <a href="https://wa.me/972594412011" target="_blank" aria-label="واتساب">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="https://www.instagram.com/mezo.ouda/?hl=ar" target="_blank" aria-label="انستجرام">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.facebook.com/moaz.ouda.2025" target="_blank" aria-label="فيسبوك">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        </div>
+
+        
+        <p class="copyright">© 2026 أناقة. جميع الحقوق محفوظة</p>
+
+    </div>
+</footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
 </body>
 </html>

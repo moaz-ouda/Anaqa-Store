@@ -80,12 +80,20 @@ img{
     font-size: 18px;
 margin-left: 150px;
     background-color: #ffa513;
+    
 }
-
+.dont_have:hover{
+    color: red;
+}
 .btn-sign:hover{
     color: #9E3B4F ;
     background-color:#FAF7F2 ;
+    transition: .7s;
+    width: 110px;
+    height: 60px ;
+
 }
+
 .goin  {
     display: grid;
     justify-content: center;
@@ -199,7 +207,7 @@ margin-left: 150px;
     background: url(../img/اللوجو\ -\ خلفية\ وردية@2x.png);
     width: 50% ;
     height: 300px;
-    margin: auto;
+    margin: 70px auto;
     align-items: center ;
     background-position: center;
     background-size: cover;
@@ -234,7 +242,7 @@ margin-left: 150px;
     height: 200px;
     border-radius: 10px;
 }
-.hero .colors a .pink:hover{margin: 0 0 20px 20px; transition: .3s;}
+.hero .colors a .pink:hover{margin: 0 0 20px 20px; transition: .3s; rotate: 360deg ;transition: .7s;}
 .hero .colors .blue{
     display: flex;
     align-items: center;
@@ -244,7 +252,7 @@ margin-left: 150px;
     height: 200px;
     border-radius: 10px;
 }
-.hero .colors a .blue:hover{ margin: 0 5px 20px 5px;  transition: .3s;}
+.hero .colors a .blue:hover{ margin: 0 5px 20px 5px;  transition: .3s;rotate: 360deg ;transition: .7s;}
 
 .hero .colors .yellow {
     display: flex;
@@ -255,4 +263,354 @@ margin-left: 150px;
     height: 200px;
     border-radius: 10px;
 }
-.hero .colors a .yellow:hover{ margin:0 20px 20px 0 ; transition: .3s; }
+.hero .colors a .yellow:hover{ margin:0 20px 20px 0 ; transition: .3s; rotate: 360deg ; transition: .7s;}
+
+
+.chevron {
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+    background-color: #FCF9F3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0 6px 10px, 0 10px 10px #86303F;
+    cursor: pointer;
+    position: fixed;
+    bottom: 100px;
+    left: 10px;
+    transition: .5s;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.chevron.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.chevron:hover {
+    padding-bottom: 20px;
+    transform: translateX(10px);
+    background-color: #9E3B4F;
+}
+
+    .footer {
+    background: #fcf9f3;
+    margin: 40px auto 0px;
+    max-width: calc(100% - 186px);
+    border-radius: 50px;
+    padding: 22px 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    }
+
+    .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    }
+
+    .social-links {
+    display: flex;
+    gap: 12px;
+    }
+
+    .social-links a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #9d3b4f;
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+    }
+
+    .social-links a:hover {
+    background: #ffa31a;
+    transform: translateY(-3px);
+    }
+
+    .copyright {
+    margin: 0;
+    color: #9d3b4f;
+    font-weight: 600;
+    font-size: 15px;
+    }
+
+
+
+
+    @media (max-width: 1024px) {
+
+    .container2 {
+        width: 94%;
+        padding: 10px 16px;
+    }
+
+    .container2 ul {
+        gap: 22px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .container2 ul a {
+        font-size: 16px;
+    }
+
+    .img-head {
+        width: 160px;
+        height: 42px;
+    }
+
+    .btn-sign {
+        margin-left: 0;
+    }
+
+    .hero {
+        width: 90%;
+    }
+
+    .img {
+        width: 70%;
+        height: 260px;
+    }
+
+    .hero p {
+        font-size: 20px;
+    }
+
+    .hero .colors .pink,
+    .hero .colors .blue,
+    .hero .colors .yellow {
+        width: 170px;
+        height: 170px;
+    }
+
+    .footer {
+        max-width: calc(100% - 80px);
+        padding: 20px 30px;
+    }
+    }
+
+
+
+    @media (max-width: 600px) {
+
+    body {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 30px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .h1 {
+        margin-top: 110px;
+        font-size: 28px;
+    }
+
+
+    .header1 {
+        top: 10px;
+    }
+
+    .container2 {
+        width: 94%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        border-radius: 25px;
+        padding: 10px 14px;
+        row-gap: 6px;
+    }
+
+    .img-head {
+        width: 120px;
+        height: 34px;
+    }
+
+    .btn-sign {
+        width: 80px;
+        height: 36px;
+        font-size: 15px;
+        margin-left: 0;
+    }
+
+    .btn-sign:hover {
+        width: 80px;
+        height: 36px;
+    }
+
+
+    .container2 ul {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+        padding: 6px 0 2px;
+        margin: 0;
+        border-top: 1px solid #e9c9d0;
+    }
+
+    .container2 ul a {
+        font-size: 15px;
+    }
+
+    .login-form {
+        padding: 22px;
+        gap: 14px;
+        border-radius: 24px;
+    }
+
+    .login-form h1 {
+        font-size: 26px;
+    }
+
+    .hero {
+        width: 94%;
+        margin: -20px auto 0;
+    }
+
+    .img {
+        width: 90%;
+        height: 200px;
+    }
+
+    .hero p {
+        font-size: 17px;
+        margin-top: -10px;
+        padding-bottom: 16px;
+    }
+
+    .hero .colors {
+        gap: 8px;
+    }
+
+    .hero .colors a {
+        flex: 1;
+        max-width: 130px;
+    }
+
+    .hero .colors .pink,
+    .hero .colors .blue,
+    .hero .colors .yellow {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        font-size: 15px;
+    }
+
+    .chevron {
+        width: 42px;
+        height: 42px;
+        bottom: 20px;
+        left: 10px;
+    }
+
+    .footer {
+        max-width: calc(100% - 24px);
+        margin: 30px auto 0;
+        border-radius: 28px;
+        padding: 18px 20px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .copyright {
+        font-size: 14px;
+    }
+    }
+
+
+
+    @media (max-width: 380px) {
+
+    .container2 ul {
+        gap: 12px;
+    }
+
+    .container2 ul a {
+        font-size: 14px;
+    }
+
+    .img {
+        height: 170px;
+    }
+    }
+
+
+
+    @media (hover: none) {
+
+    .hero .colors a .pink:hover,
+    .hero .colors a .blue:hover,
+    .hero .colors a .yellow:hover {
+        margin: 0;
+        rotate: 0deg;
+    }
+
+    .btn-sign:hover {
+        width: 90px;
+        height: 40px;
+    }
+    }
+
+    /*********************************************************************** whatsapp */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #25d366;
+    color: #fff;
+    font-size: 32px;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    z-index: 100000;
+    transition: .3s;
+    animation: waPulse 2s infinite;
+}
+.whatsapp-float:hover {
+    transform: scale(1.12);
+    background: #1ebe5b;
+}
+
+@keyframes waPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6), 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+    70% {
+        box-shadow: 0 0 0 16px rgba(37, 211, 102, 0), 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0), 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+}
+
+@media (max-width: 600px) {
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        font-size: 28px;
+        bottom: 20px;
+        right: 14px;
+    }
+}

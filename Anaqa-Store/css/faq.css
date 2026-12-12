@@ -1,0 +1,392 @@
+body {
+    margin: 0;
+    background-color: #9E3B4F;
+    font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+}
+* {
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+
+/* ===================== الهيدر ===================== */
+
+.header1 {
+    position: sticky;
+    top: 20px;
+    z-index: 99999;
+}
+.container2 {
+    background-color: #FAF7F2;
+    width: 90%;
+    margin: auto;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.container2 h1 {
+    margin: 0;
+}
+.container2 a h1 {
+    color: #9E3B4F;
+}
+.container2 ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+.container2 ul a {
+    font-size: 18px;
+    font-weight: 700;
+    color: #9E3B4F;
+}
+.container2 ul a:hover {
+    border-bottom: 2px #86303F solid;
+    border-radius: 5px;
+    padding: 10px;
+    transition: .3s;
+}
+.container2 .btns {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.btn-1,
+.btn-2,
+.btn-3 {
+    color: #FAF7F2;
+    background-color: #ffa513;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-weight: 700;
+    transition: .4s;
+}
+.btn-1:hover,
+.btn-2:hover,
+.btn-3:hover {
+    color: #9E3B4F;
+    background-color: #fff;
+}
+
+/* ===================== عنوان الصفحة ===================== */
+
+.faq-hero {
+    max-width: 800px;
+    margin: 70px auto 30px;
+    padding: 0 20px;
+    text-align: center;
+}
+.faq-hero h1 {
+    margin: 0 0 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 44px;
+    color: #ffa513;
+}
+.faq-hero p {
+    margin: 0;
+    font-size: 20px;
+    color: #FAF7F2;
+}
+
+/* ===================== الأسئلة ===================== */
+
+.faq {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+    direction: rtl;
+    text-align: right;
+}
+.faq-item {
+    background-color: #FAF7F2;
+    border-radius: 30px;
+    margin-bottom: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: .3s;
+}
+.faq-item:hover {
+    transform: translateY(-3px);
+}
+.faq-item.open {
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.3);
+}
+.faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 28px;
+    border: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 700;
+    color: #9E3B4F;
+    text-align: right;
+    cursor: pointer;
+}
+.faq-question i {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ffa513;
+    color: #FAF7F2;
+    font-size: 14px;
+    transition: transform .3s, background .3s;
+}
+.faq-item.open .faq-question i {
+    transform: rotate(180deg);
+    background: #9E3B4F;
+}
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .35s ease;
+}
+.faq-answer p {
+    margin: 0;
+    padding: 0 28px 20px;
+    line-height: 1.8;
+    color: #3D3733;
+    font-weight: 600;
+}
+
+/* ===================== زر الصعود ===================== */
+
+.chevron {
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+    background-color: #FCF9F3;
+    color: #9E3B4F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0 6px 10px, 0 10px 10px #86303F;
+    cursor: pointer;
+    position: fixed;
+    bottom: 100px;
+    left: 10px;
+    transition: .5s;
+    opacity: 0;
+    visibility: hidden;
+}
+.chevron.active {
+    opacity: 1;
+    visibility: visible;
+}
+.chevron:hover {
+    padding-bottom: 20px;
+    transform: translateX(10px);
+    background-color: #ffa513;
+    color: #fff;
+}
+
+/* ===================== الفوتر ===================== */
+
+.footer {
+    background: #fcf9f3;
+    margin: 50px auto 20px;
+    max-width: calc(100% - 186px);
+    border-radius: 50px;
+    padding: 22px 50px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+.social-links a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #9d3b4f;
+    color: #fff;
+    font-size: 20px;
+    transition: 0.3s;
+}
+.social-links a:hover {
+    background: #ffa31a;
+    transform: translateY(-3px);
+}
+.copyright {
+    margin: 0;
+    color: #9d3b4f;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* ===================== الجوال ===================== */
+
+@media (max-width: 1024px) {
+    .container2 {
+        width: 94%;
+        padding: 10px 16px;
+    }
+    .container2 ul {
+        gap: 22px;
+    }
+    .container2 ul a {
+        font-size: 16px;
+    }
+    .footer {
+        max-width: calc(100% - 80px);
+        padding: 20px 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header1 {
+        top: 10px;
+    }
+    .container2 {
+        flex-wrap: wrap;
+        border-radius: 25px;
+        padding: 10px 14px;
+        row-gap: 6px;
+    }
+    .container2 ul {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+        padding: 6px 0 2px;
+        border-top: 1px solid #e9c9d0;
+    }
+    .container2 ul a {
+        font-size: 15px;
+    }
+    .btn-1,
+    .btn-2,
+    .btn-3 {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+    .faq-hero {
+        margin-top: 40px;
+    }
+    .faq-hero h1 {
+        font-size: 32px;
+    }
+    .faq-hero p {
+        font-size: 16px;
+    }
+    .faq-question {
+        font-size: 15px;
+        padding: 14px 18px;
+    }
+    .faq-answer p {
+        padding: 0 18px 16px;
+    }
+    .chevron {
+        width: 42px;
+        height: 42px;
+        bottom: 20px;
+    }
+    .footer {
+        max-width: calc(100% - 24px);
+        border-radius: 28px;
+        padding: 18px 20px;
+    }
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+}
+
+/* ===================== الوضع الليلي ===================== */
+
+html.dark body {
+    background-color: #2a1219;
+}
+html.dark .faq-item {
+    background-color: #1e1b26;
+}
+html.dark .faq-question {
+    color: #ffa513;
+}
+html.dark .faq-answer p {
+    color: #ddd;
+}
+html.dark .container2 a h1,
+html.dark .container2 ul a {
+    color: #ffa513;
+}
+html.dark .footer {
+    background: #1b1822;
+}
+html.dark .copyright {
+    color: #ffa513;
+}
+
+/*********************************************************************** whatsapp */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #25d366;
+    color: #fff;
+    font-size: 32px;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    z-index: 100000;
+    transition: .3s;
+    animation: waPulse 2s infinite;
+}
+.whatsapp-float:hover {
+    transform: scale(1.12);
+    background: #1ebe5b;
+}
+
+@keyframes waPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6), 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+    70% {
+        box-shadow: 0 0 0 16px rgba(37, 211, 102, 0), 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0), 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+}
+
+@media (max-width: 600px) {
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        font-size: 28px;
+        bottom: 20px;
+        right: 14px;
+    }
+}
